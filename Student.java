@@ -2,7 +2,6 @@ class Student {
     String name;
     int id;
 
-    // Constructor
     Student(String name, int id) {
         this.name = name;
         this.id = id;
